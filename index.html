@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Suleyman Can Yilmaz | Portfolio</title>
+    <meta name="description" content="Yazilim Gelistirici, UI/UX Tasarimci ve Yapay Zeka Veri Uzmani" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;500;600;700&family=Varela+Round&display=swap" rel="stylesheet" />
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              heading: ['Varela Round', 'sans-serif'],
+              body: ['Nunito Sans', 'sans-serif'],
+            },
+            colors: {
+              pastel: {
+                bg: '#FAF5FF',
+                card: '#FFFFFF',
+                border: '#E9D5FF',
+                'border-light': '#F3E8FF',
+                'accent-pink': '#F9A8D4',
+                'accent-sky': '#38BDF8',
+                'accent-violet': '#A78BFA',
+              }
+            }
+          }
+        }
+      }
+    </script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body class="bg-pastel-bg font-body text-indigo-950 min-h-screen overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed top-4 left-4 right-4 z-50 bg-white/80 backdrop-blur-md border border-purple-200 rounded-2xl shadow-sm shadow-purple-100/50">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between">
+        <a href="#" class="font-heading text-lg text-violet-700 hover:text-violet-900 transition-colors duration-200 cursor-pointer">
+          SCY
+        </a>
+        <div class="hidden sm:flex items-center gap-6 text-sm font-medium">
+          <a href="#services" class="text-violet-600 hover:text-violet-900 transition-colors duration-200 cursor-pointer">Hizmetler</a>
+          <a href="#skills" class="text-violet-600 hover:text-violet-900 transition-colors duration-200 cursor-pointer">Yetenekler</a>
+          <a href="#experience" class="text-violet-600 hover:text-violet-900 transition-colors duration-200 cursor-pointer">Deneyim</a>
+          <a href="#contact" class="bg-blue-600 text-white px-4 py-2 rounded-xl hover:bg-blue-700 transition-all duration-200 cursor-pointer">
+            Iletisim
+          </a>
+        </div>
+        <!-- Mobile menu button -->
+        <button id="mobile-menu-btn" class="sm:hidden text-violet-700 cursor-pointer" aria-label="Menu">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+      <!-- Mobile menu -->
+      <div id="mobile-menu" class="hidden sm:hidden px-4 pb-4 space-y-2">
+        <a href="#services" class="block text-violet-600 hover:text-violet-900 py-2 transition-colors duration-200 cursor-pointer">Hizmetler</a>
+        <a href="#skills" class="block text-violet-600 hover:text-violet-900 py-2 transition-colors duration-200 cursor-pointer">Yetenekler</a>
+        <a href="#experience" class="block text-violet-600 hover:text-violet-900 py-2 transition-colors duration-200 cursor-pointer">Deneyim</a>
+        <a href="#contact" class="block bg-blue-600 text-white px-4 py-2 rounded-xl text-center hover:bg-blue-700 transition-all duration-200 cursor-pointer">
+          Iletisim
+        </a>
+      </div>
+    </nav>
+
+    <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 pb-16 space-y-8">
+
+      <!-- Section 1: Hero Card -->
+      <section class="card card-hero reveal" id="hero">
+        <div class="relative">
+          <!-- Decorative gradient blob -->
+          <div class="hero-blob"></div>
+          <div class="relative z-10 text-center max-w-3xl mx-auto space-y-6">
+            <!-- Avatar placeholder -->
+            <div class="w-20 h-20 mx-auto rounded-2xl bg-gradient-to-br from-violet-400 to-pink-300 flex items-center justify-center shadow-lg shadow-violet-200/50">
+              <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>
+              </svg>
+            </div>
+            <h1 class="font-heading text-2xl sm:text-3xl lg:text-4xl text-indigo-950 leading-tight">
+              Merhaba, Ben Suleyman Can Yilmaz
+            </h1>
+            <p class="text-violet-600 font-semibold text-sm sm:text-base tracking-wide">
+              Yazilim Gelistirici | UI/UX Tasarimci | Yapay Zeka Veri Uzmani
+            </p>
+            <p class="text-violet-800/80 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto">
+              Kullanici odaki estetik arayuzleri, saglam yazilim mimarileriyle birlestiriyorum. Ayni zamanda yeni nesil yapay zeka modellerinin egitimine katki sagliyorum. Karmasik problemleri basit ve sik dijital cozumlere donusturmek icin buradayim.
+            </p>
+            <div class="flex items-center justify-center gap-4 pt-2">
+              <a href="#contact" class="inline-flex items-center gap-2 bg-blue-600 text-white px-6 py-3 rounded-xl font-semibold hover:bg-blue-700 hover:scale-105 transition-all duration-200 cursor-pointer text-sm">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                </svg>
+                Iletisime Gec
+              </a>
+              <a href="#services" class="inline-flex items-center gap-2 text-violet-700 px-6 py-3 rounded-xl font-semibold border border-purple-200 hover:bg-violet-50 transition-all duration-200 cursor-pointer text-sm">
+                Hizmetlerim
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m6 9 6 6 6-6"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: Services Card -->
+      <section class="card reveal" id="services">
+        <div class="space-y-6">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-violet-100 flex items-center justify-center">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/>
+              </svg>
+            </div>
+            <h2 class="font-heading text-xl sm:text-2xl text-indigo-950">Neler Yapiyorum?</h2>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <!-- Service 1: UI/UX -->
+            <div class="service-card group">
+              <div class="w-12 h-12 rounded-xl bg-pink-100 flex items-center justify-center mb-4 group-hover:bg-pink-200 transition-colors duration-300">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#EC4899" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4Z"/>
+                </svg>
+              </div>
+              <h3 class="font-heading text-base text-indigo-950 mb-2">UI/UX Tasarim</h3>
+              <p class="text-violet-800/70 text-sm leading-relaxed">
+                Insan odaki tasarim prensipleriyle modern ve islevsel web/mobil arayuzleri tasarliyorum.
+              </p>
+            </div>
+            <!-- Service 2: Software Dev -->
+            <div class="service-card group">
+              <div class="w-12 h-12 rounded-xl bg-sky-100 flex items-center justify-center mb-4 group-hover:bg-sky-200 transition-colors duration-300">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0EA5E9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/>
+                </svg>
+              </div>
+              <h3 class="font-heading text-base text-indigo-950 mb-2">Yazilim Gelistirme</h3>
+              <p class="text-violet-800/70 text-sm leading-relaxed">
+                Ihtiyaca yonelik, temiz kod prensiplerine sadik, surdurulebilir sistemler gelistiriyorum.
+              </p>
+            </div>
+            <!-- Service 3: AI & Data -->
+            <div class="service-card group">
+              <div class="w-12 h-12 rounded-xl bg-violet-100 flex items-center justify-center mb-4 group-hover:bg-violet-200 transition-colors duration-300">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2a8 8 0 0 0-8 8c0 6 8 12 8 12s8-6 8-12a8 8 0 0 0-8-8z"/><path d="M12 12V8"/><path d="M12 12h4"/>
+                  <circle cx="12" cy="12" r="1"/>
+                </svg>
+              </div>
+              <h3 class="font-heading text-base text-indigo-950 mb-2">AI & Veri Isleme</h3>
+              <p class="text-violet-800/70 text-sm leading-relaxed">
+                Buyuk dil modellerinin (LLM) egitilmesi ve gelistirilmesi icin yuksek standartlarda veri etiketleme ve optimizasyon sagliyorum.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3: Skills Card -->
+      <section class="card reveal" id="skills">
+        <div class="space-y-6">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-sky-100 flex items-center justify-center">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0EA5E9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+              </svg>
+            </div>
+            <h2 class="font-heading text-xl sm:text-2xl text-indigo-950">Teknoloji ve Arac Cantam</h2>
+          </div>
+          <div class="space-y-6">
+            <!-- Development -->
+            <div class="space-y-3">
+              <h3 class="text-sm font-semibold text-violet-600 uppercase tracking-wider">Gelistirme</h3>
+              <div class="flex flex-wrap gap-3">
+                <!-- Git -->
+                <div class="skill-badge group">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="16"/><line x1="8" x2="16" y1="12" y2="12"/>
+                  </svg>
+                  <span>Git</span>
+                </div>
+                <!-- SQL Server -->
+                <div class="skill-badge group">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 21 19V5"/><path d="M3 12A9 3 0 0 0 21 12"/>
+                  </svg>
+                  <span>SQL Server</span>
+                </div>
+                <!-- VS Code -->
+                <div class="skill-badge group">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m7 4-4 8 4 8"/><path d="m17 4 4 8-4 8"/><line x1="14" x2="10" y1="4" y2="20"/>
+                  </svg>
+                  <span>VS Code</span>
+                </div>
+              </div>
+            </div>
+            <!-- AI -->
+            <div class="space-y-3">
+              <h3 class="text-sm font-semibold text-sky-600 uppercase tracking-wider">Yapay Zeka</h3>
+              <div class="flex flex-wrap gap-3">
+                <!-- Amazon Bedrock -->
+                <div class="skill-badge group">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0EA5E9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/>
+                  </svg>
+                  <span>Amazon Bedrock</span>
+                </div>
+                <!-- Google Vertex AI -->
+                <div class="skill-badge group">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0EA5E9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/>
+                  </svg>
+                  <span>Google Vertex AI</span>
+                </div>
+              </div>
+            </div>
+            <!-- Design -->
+            <div class="space-y-3">
+              <h3 class="text-sm font-semibold text-pink-500 uppercase tracking-wider">Tasarim</h3>
+              <div class="flex flex-wrap gap-3">
+                <!-- Figma -->
+                <div class="skill-badge group">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#EC4899" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 5.5A3.5 3.5 0 0 1 8.5 2H12v7H8.5A3.5 3.5 0 0 1 5 5.5z"/><path d="M12 2h3.5a3.5 3.5 0 1 1 0 7H12V2z"/><path d="M12 12.5a3.5 3.5 0 1 1 7 0 3.5 3.5 0 1 1-7 0z"/><path d="M5 19.5A3.5 3.5 0 0 1 8.5 16H12v3.5a3.5 3.5 0 1 1-7 0z"/><path d="M5 12.5A3.5 3.5 0 0 1 8.5 9H12v7H8.5A3.5 3.5 0 0 1 5 12.5z"/>
+                  </svg>
+                  <span>Figma</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 4: Experience & Education Card -->
+      <section class="card reveal" id="experience">
+        <div class="space-y-6">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-pink-100 flex items-center justify-center">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#EC4899" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 10 3 12 0v-5"/>
+              </svg>
+            </div>
+            <h2 class="font-heading text-xl sm:text-2xl text-indigo-950">Deneyim & Egitim</h2>
+          </div>
+          <div class="space-y-0 relative">
+            <!-- Timeline line -->
+            <div class="absolute left-[18px] top-2 bottom-2 w-0.5 bg-purple-200"></div>
+            <!-- Education -->
+            <div class="timeline-item">
+              <div class="timeline-dot bg-pink-400"></div>
+              <div class="ml-8 pb-8">
+                <span class="inline-block text-xs font-semibold text-pink-500 bg-pink-50 px-3 py-1 rounded-full mb-2">Egitim</span>
+                <h3 class="font-heading text-base text-indigo-950 mb-1">Turkcell Akademi "Genclere Yatirim Gelecege Yazilim 4.0"</h3>
+                <p class="text-violet-800/70 text-sm leading-relaxed">UI/UX Tasarim Programi Mezunu</p>
+              </div>
+            </div>
+            <!-- Freelance -->
+            <div class="timeline-item">
+              <div class="timeline-dot bg-violet-400"></div>
+              <div class="ml-8">
+                <span class="inline-block text-xs font-semibold text-violet-500 bg-violet-50 px-3 py-1 rounded-full mb-2">Freelance</span>
+                <h3 class="font-heading text-base text-indigo-950 mb-1">DataAnnotation.tech & OneForma</h3>
+                <p class="text-violet-800/70 text-sm leading-relaxed">Yapay zeka egitim projelerinde aktif veri uzmani olarak gorev aliyorum. Yuksek kalitede veri etiketleme ve model optimizasyonu sagliyorum.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 5: Personal Card -->
+      <section class="card card-personal reveal" id="personal">
+        <div class="space-y-6">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-amber-100 flex items-center justify-center">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2a10 10 0 1 0 10 10 4 4 0 0 1-5-5 4 4 0 0 1-5-5"/><path d="M8.5 8.5v.01"/><path d="M16 15.5v.01"/><path d="M12 12v.01"/><path d="M11 17v.01"/><path d="M7 14v.01"/>
+              </svg>
+            </div>
+            <h2 class="font-heading text-xl sm:text-2xl text-indigo-950">Klavyenin Arkasindaki Kisi</h2>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <!-- Hobbies grid -->
+            <div class="col-span-1 sm:col-span-2 space-y-4">
+              <p class="text-violet-800/80 text-sm leading-relaxed">
+                Sadece ekrandaki piksellerle degil, donanimla da ilgilenmeyi severim; PC sistemleri toplamak veya bozulan bir elektronigi sokup tamir etmek en buyuk hobilerimden. Yaraticiligimi yillardir okudugum manga/manhwa serilerinden ve kendi kurguladigim fantastik hikayelerden aliyorum. Tum bu uretim surecinin tek bir yakiti var: French press'te demlenmis iyi bir filtre kahve.
+              </p>
+              <div class="flex flex-wrap gap-3">
+                <div class="hobby-badge">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#D97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="18" height="12" x="3" y="4" rx="2" ry="2"/><line x1="2" x2="22" y1="20" y2="20"/>
+                  </svg>
+                  Donanim
+                </div>
+                <div class="hobby-badge">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#D97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>
+                  </svg>
+                  Manga
+                </div>
+                <div class="hobby-badge">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#D97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/>
+                  </svg>
+                  Hikaye Yazimi
+                </div>
+                <div class="hobby-badge">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#D97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><line x1="6" x2="6" y1="2" y2="4"/><line x1="10" x2="10" y1="2" y2="4"/><line x1="14" x2="14" y1="2" y2="4"/>
+                  </svg>
+                  Filtre Kahve
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 6: Contact CTA Card -->
+      <section class="card card-cta reveal" id="contact">
+        <div class="text-center max-w-2xl mx-auto space-y-6">
+          <div class="w-14 h-14 mx-auto rounded-2xl bg-blue-100 flex items-center justify-center">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+            </svg>
+          </div>
+          <h2 class="font-heading text-xl sm:text-2xl lg:text-3xl text-indigo-950">
+            Projeniz icin harika bir fikir mi var?
+          </h2>
+          <p class="text-violet-800/70 text-sm sm:text-base leading-relaxed">
+            Tasarimdan gelistirmeye, veriden yapay zekaya kadar her asamada projenize deger katmak icin hazirim. Hemen konusalim.
+          </p>
+          <a href="mailto:suleyman@example.com" class="inline-flex items-center gap-2 bg-blue-600 text-white px-8 py-3 rounded-xl font-semibold hover:bg-blue-700 hover:scale-105 transition-all duration-200 cursor-pointer text-sm sm:text-base shadow-lg shadow-blue-200/50">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+            </svg>
+            Bana Ulasin
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pb-12">
+      <div class="text-center text-violet-500 text-xs space-y-2">
+        <p>Tasarlandi ve gelistirildi &mdash; Suleyman Can Yilmaz</p>
+      </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+  </body>
+</html>

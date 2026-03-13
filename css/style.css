@@ -1,0 +1,146 @@
+/* ========================================
+   Custom Styles - Suleyman Can Yilmaz Portfolio
+   ======================================== */
+
+/* Base */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .card:hover,
+  .service-card:hover,
+  .skill-badge:hover {
+    transform: none !important;
+  }
+}
+
+/* Cards */
+.card {
+  @apply bg-white rounded-2xl p-6 sm:p-8 border border-purple-200 shadow-sm shadow-purple-100/50 transition-all duration-300 ease-out;
+}
+
+.card:hover {
+  @apply shadow-lg shadow-purple-200/40;
+}
+
+/* Hero Card */
+.card-hero {
+  @apply bg-gradient-to-br from-white via-violet-50/50 to-pink-50/30;
+}
+
+.hero-blob {
+  position: absolute;
+  top: -60px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(167, 139, 250, 0.12) 0%,
+    rgba(249, 168, 212, 0.08) 40%,
+    transparent 70%
+  );
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Service Cards */
+.service-card {
+  @apply bg-violet-50/50 rounded-2xl p-5 border border-purple-100
+         transition-all duration-300 ease-out cursor-pointer;
+}
+
+.service-card:hover {
+  @apply bg-white shadow-md shadow-purple-100/50 -translate-y-1;
+}
+
+/* Skill Badges */
+.skill-badge {
+  @apply inline-flex items-center gap-2 bg-violet-50 text-violet-700
+         px-4 py-2 rounded-full border border-purple-200 text-sm font-medium
+         transition-all duration-200 ease-out cursor-pointer;
+}
+
+.skill-badge:hover {
+  @apply bg-violet-100 border-purple-300;
+}
+
+/* Timeline */
+.timeline-item {
+  position: relative;
+  padding-left: 0;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: 12px;
+  top: 4px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 3px solid white;
+  box-shadow: 0 0 0 2px #E9D5FF;
+}
+
+/* Personal Card */
+.card-personal {
+  @apply bg-gradient-to-br from-amber-50/40 via-white to-pink-50/30 border-amber-200/60;
+}
+
+.hobby-badge {
+  @apply inline-flex items-center gap-2 bg-amber-50 text-amber-700
+         px-4 py-2 rounded-full border border-amber-200 text-sm font-medium
+         transition-all duration-200 ease-out;
+}
+
+/* CTA Card */
+.card-cta {
+  @apply bg-gradient-to-br from-blue-50/60 via-white to-violet-50/40;
+}
+
+/* Reveal Animations */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Stagger delays */
+.reveal:nth-child(2) { transition-delay: 0.05s; }
+.reveal:nth-child(3) { transition-delay: 0.1s; }
+.reveal:nth-child(4) { transition-delay: 0.15s; }
+.reveal:nth-child(5) { transition-delay: 0.2s; }
+.reveal:nth-child(6) { transition-delay: 0.25s; }
+
+/* Focus States */
+a:focus-visible,
+button:focus-visible {
+  @apply outline-none ring-2 ring-violet-400 ring-offset-2 ring-offset-white rounded-lg;
+}
+
+/* Nav backdrop blur fallback */
+@supports not (backdrop-filter: blur(12px)) {
+  nav {
+    background-color: rgba(255, 255, 255, 0.95);
+  }
+}
