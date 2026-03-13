@@ -11,25 +11,33 @@ html {
   scroll-behavior: smooth;
 }
 
+body {
+  opacity: 0;
+  animation: bodyFadeIn 0.4s ease-out 0.1s forwards;
+}
+
+@keyframes bodyFadeIn {
+  to { opacity: 1; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
   }
-  .reveal {
-    opacity: 1 !important;
-    transform: none !important;
-    transition: none !important;
+  body {
+    opacity: 1;
+    animation: none;
   }
-  .card:hover,
-  .service-card:hover,
-  .skill-badge:hover {
+  nav {
+    opacity: 1 !important;
     transform: none !important;
   }
 }
 
 /* Cards */
 .card {
-  @apply bg-white rounded-2xl p-6 sm:p-8 border border-purple-200 shadow-sm shadow-purple-100/50 transition-all duration-300 ease-out;
+  @apply bg-white rounded-2xl p-6 sm:p-8 border border-purple-200 shadow-sm shadow-purple-100/50 transition-shadow duration-300 ease-out;
+  will-change: auto;
 }
 
 .card:hover {
@@ -50,8 +58,8 @@ html {
   height: 400px;
   background: radial-gradient(
     ellipse at center,
-    rgba(167, 139, 250, 0.12) 0%,
-    rgba(249, 168, 212, 0.08) 40%,
+    rgba(167, 139, 250, 0.15) 0%,
+    rgba(249, 168, 212, 0.1) 40%,
     transparent 70%
   );
   border-radius: 50%;
@@ -73,7 +81,7 @@ html {
 .skill-badge {
   @apply inline-flex items-center gap-2 bg-violet-50 text-violet-700
          px-4 py-2 rounded-full border border-purple-200 text-sm font-medium
-         transition-all duration-200 ease-out cursor-pointer;
+         transition-colors duration-200 ease-out cursor-pointer;
 }
 
 .skill-badge:hover {
@@ -97,6 +105,10 @@ html {
   box-shadow: 0 0 0 2px #E9D5FF;
 }
 
+.timeline-line {
+  transform-origin: top center;
+}
+
 /* Personal Card */
 .card-personal {
   @apply bg-gradient-to-br from-amber-50/40 via-white to-pink-50/30 border-amber-200/60;
@@ -105,32 +117,13 @@ html {
 .hobby-badge {
   @apply inline-flex items-center gap-2 bg-amber-50 text-amber-700
          px-4 py-2 rounded-full border border-amber-200 text-sm font-medium
-         transition-all duration-200 ease-out;
+         transition-colors duration-200 ease-out cursor-pointer;
 }
 
 /* CTA Card */
 .card-cta {
   @apply bg-gradient-to-br from-blue-50/60 via-white to-violet-50/40;
 }
-
-/* Reveal Animations */
-.reveal {
-  opacity: 0;
-  transform: translateY(24px);
-  transition: opacity 0.5s ease-out, transform 0.5s ease-out;
-}
-
-.reveal.visible {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-/* Stagger delays */
-.reveal:nth-child(2) { transition-delay: 0.05s; }
-.reveal:nth-child(3) { transition-delay: 0.1s; }
-.reveal:nth-child(4) { transition-delay: 0.15s; }
-.reveal:nth-child(5) { transition-delay: 0.2s; }
-.reveal:nth-child(6) { transition-delay: 0.25s; }
 
 /* Focus States */
 a:focus-visible,
@@ -143,4 +136,14 @@ button:focus-visible {
   nav {
     background-color: rgba(255, 255, 255, 0.95);
   }
+}
+
+/* Floating particles (decorative) */
+.particle {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  pointer-events: none;
+  opacity: 0;
 }
